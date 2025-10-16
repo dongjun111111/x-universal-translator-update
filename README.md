@@ -35,7 +35,7 @@ Installation
 Use go get 
 
 ```shell
-go get github.com/go-playground/universal-translator
+go get github.com/go-playground/x-universal-translator-update
 ```
 
 Usage & Documentation
